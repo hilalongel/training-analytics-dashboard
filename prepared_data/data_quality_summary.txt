@@ -1,0 +1,21 @@
+Demo Training Monitoring - Data Preparation Summary
+================================================
+Raw training rows: 14,400
+Employees: 600
+Organizations: 12
+Exact course code + name combinations: 25
+Courses after cosmetic name normalization: 24
+Cosmetic course-name variants merged: 1
+Exact duplicate raw rows: 0
+
+Status distribution:
+- Tamamlandı: 12,925
+- Devam ediyor: 822
+- Başlamadı: 653
+
+Validation result: PASSED
+All input records are fictional.
+Status is taken directly from the synthetic source field.
+Course codes are not unique in this synthetic dataset.
+Different courses deliberately share some codes.
+Cosmetic I/İ/ı/i differences are normalized only for course matching.
